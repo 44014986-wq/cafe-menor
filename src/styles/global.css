@@ -2,7 +2,7 @@
 
 /* LA MARCA DEL CAFÉ
    Cambia un color aquí y cambia en toda la página.
-   El color "vino" se usa con las clases bg-cafe, text-cafe y border-cafe. */
+   El color "verde-selva" se usa con las clases bg-cafe, text-cafe y border-cafe. */
 @theme {
 	--color-verde-selva: #0f3d2e;
 	--color-vino: #5c1a1b;
