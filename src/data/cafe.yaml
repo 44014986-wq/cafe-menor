@@ -2,7 +2,7 @@
 
 cafe:
   nombre: Café Alto Mayo
-  lema: El aroma del cafe riojano en cada taza.
+  lema: El Aroma del Cafe Riojano en cada Taza.
   lugar: Rioja, San Martín
   horario: Lunes a sábado, de 7:00 a. m. a 8:00 p. m.
   # El número lleva 51 delante, sin espacios. En clase deja las X: la página la ve cualquiera.
